@@ -1,0 +1,22 @@
+[
+    {
+        "Date": "23-12-2026 11:39:10",
+        "Product": "Laptop",
+        "Base Price": 1000,
+        "Demand": 70,
+        "Stock": 50,
+        "Competitor Price": 1100,
+        "Recommended Price": 999.49,
+        "Price Change (%)": -0.05
+    },
+    {
+        "Date": "23-12-2026 11:39:25",
+        "Product": "Laptop",
+        "Base Price": 1000,
+        "Demand": 91,
+        "Stock": 50,
+        "Competitor Price": 1100,
+        "Recommended Price": 1027.28,
+        "Price Change (%)": 2.73
+    }
+]
